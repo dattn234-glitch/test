@@ -20,11 +20,11 @@ import {
 import { Category } from './types';
 
 export const CATEGORIES: Category[] = [
-  { id: 'work', name: 'Work', gradient: 'linear-gradient(135deg, #6366f1 0%, #a855f7 100%)' },
-  { id: 'personal', name: 'Personal', gradient: 'linear-gradient(135deg, #f59e0b 0%, #d97706 100%)' },
-  { id: 'ideas', name: 'Ideas', gradient: 'linear-gradient(135deg, #10b981 0%, #059669 100%)' },
-  { id: 'urgent', name: 'Urgent', gradient: 'linear-gradient(135deg, #ef4444 0%, #b91c1c 100%)' },
-  { id: 'health', name: 'Health', gradient: 'linear-gradient(135deg, #ec4899 0%, #be185d 100%)' },
+  { id: 'work', name: 'Work', gradient: '#e3e2e0' },
+  { id: 'personal', name: 'Personal', gradient: '#d3e5ef' },
+  { id: 'ideas', name: 'Ideas', gradient: '#e7e9d7' },
+  { id: 'urgent', name: 'Urgent', gradient: '#fadec9' },
+  { id: 'reading', name: 'Reading', gradient: '#f5e0e9' },
 ];
 
 export const ICONS = {
@@ -46,12 +46,13 @@ export const ICONS = {
 };
 
 export const getRandomGradient = () => {
-  const gradients = [
-    'linear-gradient(135deg, #6366f1 0%, #a855f7 100%)',
-    'linear-gradient(135deg, #3b82f6 0%, #2dd4bf 100%)',
-    'linear-gradient(135deg, #f43f5e 0%, #fb923c 100%)',
-    'linear-gradient(135deg, #8b5cf6 0%, #ec4899 100%)',
-    'linear-gradient(135deg, #10b981 0%, #3b82f6 100%)',
+  const colors = [
+    '#e3e2e0',
+    '#d3e5ef',
+    '#e7e9d7',
+    '#fadec9',
+    '#f5e0e9',
+    '#d4eee2',
   ];
-  return gradients[Math.floor(Math.random() * gradients.length)];
+  return colors[Math.floor(Math.random() * colors.length)];
 };
